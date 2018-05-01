@@ -6,9 +6,9 @@
   "private": false,
   "main": "dist/index.js",
   "scripts": {
-    "dev": "node_modules/.bin/webpack-dev-server --config ./build/webpack.dev.conf.js",
-    "build:doc": "webpack -p --hide-modules --config ./build/webpack.dev.conf.js",
-    "build": "webpack -p --hide-modules --config ./build/webpack.prod.conf.js",
+    "dev": "node init && node_modules/.bin/webpack-dev-server --config ./build/webpack.dev.conf.js",
+    "build:doc": "node init && webpack -p --hide-modules --config ./build/webpack.dev.conf.js",
+    "build": "node init && webpack -p --hide-modules --config ./build/webpack.prod.conf.js",
     "release": "bash ./build/release.sh"
   },
   "dependencies": {
